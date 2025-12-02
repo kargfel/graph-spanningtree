@@ -48,11 +48,11 @@ cd spanning-tree-sim
 
 ```bash
 python main.py
-
+```
 3.  **Check the output:**
     * **Console:** Displays the routing table (Next Hop for every node).
     * **File:** Generates `spanning_tree_result.txt` containing the final tree structure.
-```
+
 ---
 
 ## 📝 File Formats
